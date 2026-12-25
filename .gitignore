@@ -1,0 +1,6 @@
+tools/osm/
+__pycache__/
+drafts/
+shots/
+PRODUCT.md
+.impeccable/
